@@ -7,7 +7,6 @@ Each user should have his own API key, which autorize him during using the plugi
 
 [[https://github.com/OpenGeoLabs/qgis-world-from-space-plugin/blob/main/img/settings_window.png|alt=Settings window]]
 
-Settings window
 
 ### Important
 Plugin runs with selected polygon or polygons, which should be ready to use in advance. Layer with these selected polygon(s) must be active in Layers window.
@@ -23,7 +22,5 @@ Plugin is set via folowing paremeters:
 * Form of result: List of result types. Option Observation will return directly map of selected index. Second option Field zonation provides the same map, where the values are classified into several categories. Third possibility Time series draws the graph, which presents evolution of selected index (average of its values over the selected polygon(s)) in accesible days.  
 
 [[https://github.com/OpenGeoLabs/qgis-world-from-space-plugin/blob/main/img/img_3.png|alt=Main window]]
-
-Main plugin window
 
 Button Get data will run downloading the data accodring to settings. Obtained data (raster layer or graph) are temporary. It could be saved localy by pressing the button Save [[https://github.com/OpenGeoLabs/qgis-world-from-space-plugin/blob/main/img/save_button.png|alt=Save button]].
