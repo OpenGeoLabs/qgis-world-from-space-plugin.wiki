@@ -1,4 +1,4 @@
-# Plugin QGIS - World from space
+# Plugin QGIS - Dyna Crop
 
 ## Summary
 The plugin connects to the DynaCrop API from World from Space and show environmental earth observation indexes focused to the agriculture area.
