@@ -26,6 +26,6 @@ Plugin is set via folowing paremeters:
 * Form of result: List of result types. Option Observation will return directly map of selected index. Second option Field zonation provides the same map, where the values are classified into several categories. Third possibility Time series draws the graph, which presents evolution of selected index (average of its values over the selected polygon(s)) in accesible days.
 * Zones: In a case of for of result "zones" the number of zones can be specified
 
-[[https://github.com/OpenGeoLabs/qgis-world-from-space-plugin/blob/main/img/img_3.png|alt=Main window]]
+[[https://github.com/OpenGeoLabs/qgis-world-from-space-plugin/blob/main/img/main_plugin_window.png|alt=Main window]]
 
 Button Get data will run downloading the data accodring to settings. Obtained data (raster layer or graph) are temporary. It could be saved localy by pressing the button Save [[https://github.com/OpenGeoLabs/qgis-world-from-space-plugin/blob/main/img/save_button.png|alt=Save button]].
